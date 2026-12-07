@@ -32,7 +32,7 @@ library
                          Ice40.Spi,
                          Ice40.Spram
         hs-source-dirs: src
-        build-depends: base          >= 4.18 && < 4.21,
+        build-depends: base          >= 4.18 && < 4.22,
                        interpolate   >= 0.2  && < 0.3,
                        clash-prelude >= 1.10 && < 1.11,
                        ghc-typelits-natnormalise,
