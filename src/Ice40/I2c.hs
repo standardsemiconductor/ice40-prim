@@ -135,7 +135,7 @@ import Data.String.Interpolate.Util (unindent)
   ]
   |]) #-}
 
-{-# NOINLINE i2cPrim #-}
+{-# OPAQUE i2cPrim #-}
 i2cPrim
   :: String          -- ARG[0]  initAddr
   -> String          -- ARG[1]  busAddr

@@ -76,7 +76,7 @@ import Data.String.Interpolate.Util (unindent)
   |]) #-}
 
 -- | PLL Core primitive
-{-# NOINLINE pllCorePrim #-}
+{-# OPAQUE pllCorePrim #-}
 pllCorePrim 
   :: KnownDomain dom'            -- ARG[0]
   => BitVector 7                 -- ^ divf

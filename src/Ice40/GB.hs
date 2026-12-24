@@ -36,6 +36,6 @@ import Data.String.Interpolate.Util (unindent)
   |]) #-}
 
 -- | Global buffer primitive
-{-# NOINLINE gbPrim #-}
+{-# OPAQUE gbPrim #-}
 gbPrim :: Clock dom -> Clock dom
 gbPrim !clk = clk

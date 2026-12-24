@@ -49,7 +49,7 @@ import Ice40.Clock
   |]) #-}
 
 -- | Low frequency oscillator 10 kHz
-{-# NOINLINE lf10kHz #-}
+{-# OPAQUE lf10kHz #-}
 lf10kHz
   :: Signal dom Bool -- ^ CLKLFPU - Power up the LFOSC circuit. After power up, oscillator output will be stable after 100us. Active High.
   -> Signal dom Bool -- ^ CLKLFEN - Enable the clock output. Enable should be low for the 100us power up period. Active High.
@@ -86,7 +86,7 @@ lf10kHz !_ !_ = Clock SSymbol Nothing
   ]
   |]) #-}
 
-{-# NOINLINE hfPrim #-}
+{-# OPAQUE hfPrim #-}
 hfPrim
   :: KnownDomain dom            -- ARG[0]
   => KnownDomain dom'           -- ARG[1]
