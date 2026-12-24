@@ -121,7 +121,7 @@ ledPrim !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ !_ = (pure 0, pure 0, pure 
 -- +---------------+----------+-------------------------------------------+--------+
 -- | 0101          | LEDDBCRR | LED Driver Breathe On Control Register    | W      |
 -- +---------------+----------+-------------------------------------------+--------+
--- | 0110          | LEDDBCFR | LED Driver Breate Off Control Register    | W      |
+-- | 0110          | LEDDBCFR | LED Driver Breathe Off Control Register   | W      |
 -- +---------------+----------+-------------------------------------------+--------+
 -- | 0001          | LEDDPWRR | LED Driver Pulse Width Register for RED   | W      |
 -- +---------------+----------+-------------------------------------------+--------+
