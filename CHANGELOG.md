@@ -1,5 +1,9 @@
 # Revision history for ice40-prim
 
+## 0.4.0.0 -- 2026-12-24
+* Update dependency bounds: clash-prelude-1.10
+* Replace NOINLINE with OPAQUE
+
 ## 0.3.1.4 -- 2024-01-15
 * Update dependency bounds: clash-prelude-1.8
 
